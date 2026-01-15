@@ -1,0 +1,5 @@
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControl_Lib_VKCP\obj\Debug\VoiceControl_Lib_VKCP.csprojAssemblyReference.cache
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControl_Lib_VKCP\bin\Debug\VoiceControl_Lib_VKCP.dll
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControl_Lib_VKCP\bin\Debug\VoiceControl_Lib_VKCP.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControl_Lib_VKCP\obj\Debug\VoiceControl_Lib_VKCP.dll
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControl_Lib_VKCP\obj\Debug\VoiceControl_Lib_VKCP.pdb

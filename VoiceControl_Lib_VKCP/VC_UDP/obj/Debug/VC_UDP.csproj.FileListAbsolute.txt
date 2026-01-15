@@ -1,0 +1,10 @@
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\bin\Debug\VC_UDP.exe.config
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\bin\Debug\VC_UDP.exe
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\bin\Debug\VC_UDP.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\bin\Debug\VoiceControl_Lib_VKCP.dll
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\bin\Debug\VoiceControl_Lib_VKCP.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\obj\Debug\VC_UDP.csproj.AssemblyReference.cache
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\obj\Debug\VC_UDP.csproj.CoreCompileInputs.cache
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\obj\Debug\VC_UDP.csproj.CopyComplete
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\obj\Debug\VC_UDP.exe
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VC_UDP\obj\Debug\VC_UDP.pdb

@@ -1,0 +1,7 @@
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\AudioAPI\bin\Debug\AudioAPI.exe.config
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\AudioAPI\bin\Debug\AudioAPI.exe
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\AudioAPI\bin\Debug\AudioAPI.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\AudioAPI\obj\Debug\AudioAPI.exe
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\AudioAPI\obj\Debug\AudioAPI.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\AudioAPI\obj\Debug\AudioAPI.csproj.AssemblyReference.cache
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\AudioAPI\obj\Debug\AudioAPI.csproj.CoreCompileInputs.cache

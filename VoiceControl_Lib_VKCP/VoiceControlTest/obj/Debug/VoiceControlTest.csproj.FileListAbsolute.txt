@@ -1,0 +1,10 @@
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\bin\Debug\VoiceControlTest.exe.config
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\bin\Debug\VoiceControlTest.exe
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\bin\Debug\VoiceControlTest.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\bin\Debug\VoiceControl_Lib_VKCP.dll
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\bin\Debug\VoiceControl_Lib_VKCP.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\obj\Debug\VoiceControlTest.csproj.CopyComplete
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\obj\Debug\VoiceControlTest.exe
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\obj\Debug\VoiceControlTest.pdb
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\obj\Debug\VoiceControlTest.csproj.AssemblyReference.cache
+C:\git\VIKY_2\10Dev\VoiceActivation2021\VoiceControl_Lib_VKCP\VoiceControlTest\obj\Debug\VoiceControlTest.csproj.CoreCompileInputs.cache
